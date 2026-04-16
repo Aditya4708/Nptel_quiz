@@ -1,0 +1,14 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.*
+.env.local
+.env.*.local
+*.log
+
+# PDFs and heavy files or generated texts
+*.pdf
+*_text.txt
+pdf_output.txt
